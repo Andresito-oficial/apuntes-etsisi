@@ -40,11 +40,23 @@
                 "currentVersion": "1.12.7"
               },
               "icon": "lucide-book-up",
-              "title": "Release Notes 1.12.7"
+              "title": "Registro de cambios 1.12.7"
+            }
+          },
+          {
+            "id": "dd5ba8115e3c72a6",
+            "type": "leaf",
+            "state": {
+              "type": "excalidraw",
+              "state": {
+                "file": "Álgebra/AA4.md"
+              },
+              "icon": "excalidraw-icon",
+              "title": "AA4"
             }
           }
         ],
-        "currentTab": 2
+        "currentTab": 3
       }
     ],
     "direction": "vertical"
@@ -64,10 +76,12 @@
               "type": "file-explorer",
               "state": {
                 "sortOrder": "alphabetical",
-                "autoReveal": true
+                "autoReveal": true,
+                "showSearch": false,
+                "searchQuery": ""
               },
               "icon": "lucide-folder-closed",
-              "title": "Files"
+              "title": "Explorador de archivos"
             }
           },
           {
@@ -192,66 +206,66 @@
   },
   "left-ribbon": {
     "hiddenItems": {
-      "bases:Create new base": false,
-      "switcher:Open quick switcher": false,
-      "graph:Open graph view": false,
-      "canvas:Create new canvas": false,
-      "daily-notes:Open today's daily note": false,
-      "templates:Insert template": false,
-      "command-palette:Open command palette": false,
+      "switcher:Abrir selector rápido": false,
+      "graph:Abrir vista gráfica": false,
+      "canvas:Crear nuevo lienzo": false,
+      "daily-notes:Abrir la nota de hoy": false,
+      "templates:Insertar plantilla": false,
+      "command-palette:Abrir paleta de comandos": false,
+      "bases:Crear nueva base": false,
       "obsidian-excalidraw-plugin:New drawing": false,
       "fit:Fit Sync": false
     }
   },
-  "active": "78b0631b61863fab",
+  "active": "dd5ba8115e3c72a6",
   "lastOpenFiles": [
-    "_fit/Física/Drawing 2025-01-30 13.33.19.excalidraw.md",
-    "Física/Drawing 2025-01-30 13.33.19.excalidraw.excalidraw",
+    "Álgebra/Álgebra.md",
+    "Álgebra/AA4.md",
     "Álgebra/Drawing 2025-04-08 20.37.53.excalidraw.md",
+    "Álgebra/Drawing 2025-02-19 16.20.18.excalidraw.md",
+    "Álgebra/Drawing 2025-01-31 09.38.18.excalidraw-mujica-safeBackup-0001.md",
+    "Álgebra/Drawing 2025-01-31 09.38.18.excalidraw-fraxinus-safeBackup-0001.md",
+    "Álgebra/Drawing 2025-01-31 09.38.18.excalidraw.md",
+    "Álgebra/Drawing 2025-01-31 09.38.18.excalidraw",
+    "Álgebra/Drawing 2025-01-31 09.38.18.excalidraw.excalidraw",
+    "Lógica y matemática discreta/Grafos_24_25.pdf",
+    "Lógica y matemática discreta/Drawing 2024-12-04 09.12.23.excalidraw.md",
+    "Lógica y matemática discreta/Drawing 2024-11-06 09.10.03.excalidraw.md",
+    "Lógica y matemática discreta/Drawing 2024-10-23 16.00.51.excalidraw.md",
+    "Lógica y matemática discreta/Drawing 2024-10-17 09.10.57.excalidraw.md",
+    "Lógica y matemática discreta/Drawing 2024-10-03 14.36.15.excalidraw.md",
+    "Lógica y matemática discreta/Drawing 2024-09-29 10.12.11.excalidraw.md",
+    "Lógica y matemática discreta/Drawing 2024-09-25 09.21.34.excalidraw.md",
+    "Pasted Image 20250121205116_075.png",
+    "Pasted Image 20250121215417_346.png",
+    "Pasted Image 20250122100633_674.png",
+    "Pasted Image 20250425114559_490.png",
+    "Prueba de funcionamiento en VM Kali.md",
+    "Untitled 1.md",
+    "Untitled.md",
+    "Untitled.canvas",
+    "ubuntu.md",
+    "Sin título.canvas",
+    "Análisis matemático/Drawing 2024-10-04 13.07.08.excalidraw.md",
+    "file:/home/andres/OneDrive/apuntes-etsisi-1/primero/apuntes/análisis matemático/Excalidraw/Drawing 2024-11-30 20.30.17.excalidraw.md",
+    "file:/home/andres/OneDrive/apuntes-etsisi-1/primero/apuntes/análisis matemático/Excalidraw/Drawing 2024-10-06 12.19.26.excalidraw.md",
+    "Análisis matemático/Drawing 2025-01-23 17.14.44.excalidraw.md",
+    "Análisis matemático/Drawing 2024-12-31 12.21.49.excalidraw.md",
+    "Análisis matemático/Drawing 2024-11-14 16.45.49.excalidraw.md",
+    "Análisis matemático/Drawing 2024-11-12 16.20.48.excalidraw.md",
+    "Análisis matemático/Drawing 2024-10-27 11.42.59.excalidraw.md",
+    "Análisis matemático/Drawing 2024-10-04 13.07.08.excalidraw",
+    "Física/Drawing 2025-01-30 13.33.19.excalidraw.excalidraw",
     "_fit/Estructura de computadores/MEM2X7.ms14 (Security copy)",
     "_fit/Física/practica 4 física.ms14",
-    "_fit/AES/AES.md",
     "_fit/Física/practica 5.1 física.ms14 (Security copy)",
     "_fit/Física/práctica 5.1.2.ms14 (Security copy)",
     "_fit/Física/PuertaOR.ms14",
-    "_fit/AES/TEMA 3 Clase 1 Brecha Digital.pptx",
-    "_fit/AES",
-    "_fit/Fundamentos de seguridad/Fundamentos de seguridad.md",
-    "_fit/Estructura de computadores/ExamenLaboratorioParcial-2_IWSIM11-2(B).docx",
-    "_fit/Estructura de computadores/MEM2X7.ms14",
-    "_fit/Estructura de computadores/Estructura de computadores.md",
-    "_fit/Física/Física.md",
-    "_fit/_fit.md",
-    "Álgebra/Drawing 2025-03-13 19.08.36.excalidraw.md",
-    "Álgebra/Drawing 2025-03-11 17.32.17.excalidraw.md",
-    "Álgebra/Drawing 2025-01-31 09.38.18.excalidraw-fraxinus-safeBackup-0001.md",
-    "Álgebra/Drawing 2025-01-31 09.38.18.excalidraw.md",
-    "Álgebra/Álgebra.md",
-    "Análisis matemático/Drawing 2024-10-04 13.07.08.excalidraw.md",
-    "Estructura de computadores/Drawing 2025-03-17 12.00.42.excalidraw.md",
-    "Estructura de computadores/Drawing 2025-03-12 09.09.29.excalidraw-fraxinus-safeBackup-0001.md",
-    "Estructura de computadores/Drawing 2025-03-12 09.09.29.excalidraw.md",
-    "Estructura de computadores/Estructura de computadores.md",
-    "Análisis matemático/Drawing 2024-10-11 13.05.45.excalidraw.md",
-    "Análisis matemático/Drawing 2024-10-18 13.17.51.excalidraw.md",
-    "Análisis matemático/Drawing 2024-09-26 10.02.12.excalidraw.md",
-    "Lógica y matemática discreta/Lógica y matemática discreta.md",
-    "Fundamentos de seguridad/Fundamentos de seguridad.md",
-    "Fundamentos de computadores/Fundamentos de computadores.md",
-    "Física/Física.md",
-    "Excalidraw/Excalidraw.md",
-    "Ed/Ed.md",
     "Física/Practica2-3-3.jpg",
     "Física/Practica2-3-2.jpg",
     "Física/Practica2-3-1.jpg",
     "Física/Practica2-2.jpg",
     "Física/Practica2-2-2.jpg",
-    "Física/Practica2-1.jpg",
-    "Física/Practica2-1-2.jpg",
-    "Pasted Image 20250122100633_674.png",
-    "Pasted Image 20250121215417_346.png",
-    "Pasted Image 20250121205116_075.png",
-    "Untitled.canvas",
-    "Sin título.canvas"
+    "Física/Practica2-1.jpg"
   ]
 }
